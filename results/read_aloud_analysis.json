@@ -1,0 +1,84 @@
+{
+  "config": "read_aloud",
+  "n_total": 100,
+  "n_valid": 100,
+  "n_failed": 0,
+  "macro_wer": 0.5360983761250789,
+  "micro_wer": 0.5292504570383912,
+  "ci_95_lo": 0.47859063451168715,
+  "ci_95_hi": 0.594518544020479,
+  "substitutions": 411,
+  "deletions": 131,
+  "insertions": 37,
+  "ref_word_count": 1094,
+  "dialect_breakdown": {
+    "amagermål": {
+      "mean_wer": 0.5258234480660952,
+      "n": 12
+    },
+    "bornholmsk": {
+      "mean_wer": 0.5266521672771672,
+      "n": 8
+    },
+    "fynsk": {
+      "mean_wer": 0.36363636363636365,
+      "n": 1
+    },
+    "himmerlandsk": {
+      "mean_wer": 0.3315018315018315,
+      "n": 5
+    },
+    "langelandsk": {
+      "mean_wer": 0.7472727272727272,
+      "n": 5
+    },
+    "lollandsk": {
+      "mean_wer": 0.41785714285714287,
+      "n": 5
+    },
+    "morsingmål": {
+      "mean_wer": 1.0346700083542189,
+      "n": 3
+    },
+    "nordfalstersk": {
+      "mean_wer": 0.3769230769230769,
+      "n": 4
+    },
+    "nordsjællandsk": {
+      "mean_wer": 0.49710858585858586,
+      "n": 10
+    },
+    "nørrejysk": {
+      "mean_wer": 0.726924001924002,
+      "n": 12
+    },
+    "sjællandsk": {
+      "mean_wer": 0.24545454545454548,
+      "n": 2
+    },
+    "syd for rigsgrænsen: mellemslesvisk, angelmål, fjoldemål": {
+      "mean_wer": 0.9,
+      "n": 1
+    },
+    "sønderjysk": {
+      "mean_wer": 0.45539529914529914,
+      "n": 4
+    },
+    "vendsysselsk (m. hanherred og læsø)": {
+      "mean_wer": 0.24545778295778295,
+      "n": 6
+    },
+    "vestjysk": {
+      "mean_wer": 0.6518428330928331,
+      "n": 6
+    },
+    "østjysk": {
+      "mean_wer": 0.4412185386975303,
+      "n": 14
+    },
+    "østligt sønderjysk (m. als)": {
+      "mean_wer": 1.0803571428571428,
+      "n": 2
+    }
+  }
+}

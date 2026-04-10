@@ -1,0 +1,10 @@
+{
+  "conversation": {
+    "total_in_split": 8438,
+    "excluded_overlap": 3060,
+    "excluded_too_long": 0,
+    "decode_errors": 0,
+    "available_after_filter": 5378,
+    "sampled": 100
+  }
+}
